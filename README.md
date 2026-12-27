@@ -5,3 +5,5 @@ Private Web Bloom preview for review. Open index.html through a local static ser
 The [Instagram profile](https://www.instagram.com/zeyafitwear.lb/) and individual post links in data.js are the sources for 6 product selections. The contact page and footer contain the shop's published contact routes. Verify image rights, current product information and contacts with the owner before publication.
 
 The request bag prepares an inquiry. The visitor chooses whether to send it. Payments and live stock are not connected.
+
+Ready to deploy — 2026-12-27
